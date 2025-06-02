@@ -1,0 +1,92 @@
+.log-viewer {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.log-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #30363d;
+}
+
+.log-header h2 {
+  font-size: 1.1rem;
+  color: #c9d1d9;
+}
+
+.log-count {
+  background-color: #0d1117;
+  color: #6e7681;
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.85rem;
+}
+
+.log-content {
+  flex: 1;
+  overflow-y: auto;
+  background-color: #0d1117;
+  border-radius: 6px;
+  padding: 1rem;
+  font-family: 'Courier New', monospace;
+  font-size: 0.85rem;
+}
+
+.no-logs {
+  color: #6e7681;
+  text-align: center;
+  padding: 2rem 0;
+}
+
+.logs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.log-line {
+  display: flex;
+  gap: 1rem;
+  color: #8b949e;
+  padding: 0.25rem 0;
+  line-height: 1.5;
+}
+
+.log-time {
+  color: #6e7681;
+  min-width: 100px;
+  flex-shrink: 0;
+}
+
+.log-job {
+  color: #58a6ff;
+  min-width: 130px;
+  flex-shrink: 0;
+}
+
+.log-message {
+  color: #c9d1d9;
+  flex: 1;
+  word-break: break-word;
+}
+
+.log-content::-webkit-scrollbar {
+  width: 8px;
+}
+
+.log-content::-webkit-scrollbar-track {
+  background: #0d1117;
+}
+
+.log-content::-webkit-scrollbar-thumb {
+  background: #30363d;
+  border-radius: 4px;
+}
+
+.log-content::-webkit-scrollbar-thumb:hover {
+  background: #3d444d;
+}

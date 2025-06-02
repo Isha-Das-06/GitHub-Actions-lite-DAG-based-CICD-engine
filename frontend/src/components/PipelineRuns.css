@@ -1,0 +1,75 @@
+.pipeline-runs h2 {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  color: #c9d1d9;
+}
+
+.pipeline-runs .empty {
+  color: #6e7681;
+  text-align: center;
+  padding: 2rem 0;
+}
+
+.runs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.run-item {
+  display: flex;
+  gap: 1rem;
+  padding: 0.75rem;
+  background-color: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+  align-items: flex-start;
+}
+
+.run-item:hover {
+  background-color: #161b22;
+  border-color: #58a6ff;
+}
+
+.run-item.active {
+  background-color: #1f6feb;
+  border-color: #388bfd;
+}
+
+.run-status {
+  font-size: 1.2rem;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.run-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.run-id {
+  font-family: monospace;
+  font-size: 0.85rem;
+  color: #58a6ff;
+  margin-bottom: 0.25rem;
+}
+
+.run-status-text {
+  font-size: 0.9rem;
+  color: #c9d1d9;
+  text-transform: capitalize;
+  margin-bottom: 0.25rem;
+}
+
+.run-time {
+  font-size: 0.8rem;
+  color: #8b949e;
+  margin-bottom: 0.25rem;
+}
+
+.run-jobs {
+  font-size: 0.8rem;
+  color: #6e7681;
+}
